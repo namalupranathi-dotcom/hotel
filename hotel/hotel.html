@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotel Food Ordering System</title>
+  <link rel="stylesheet" href="hotel.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <h1>🍽️ HOTEL FOOD MENU</h1>
+      <p>Welcome! Order Your Favourite Food</p>
+    </header>
+
+    <!-- Menu Container -->
+    <div id="menu-container"></div>
+
+    <!-- Order Summary & Total Bill -->
+    <div class="order-section">
+      <h2>🧾 Your Order & Total Bill</h2>
+      <div id="order-content">
+        <p class="empty-msg">No items added yet. Please select items from the menu.</p>
+      </div>
+      <div class="bill-footer">
+        <div class="total-bill">Total Bill: ₹<span id="total-amount">0</span></div>
+        <div>
+          <button class="clear-btn" onclick="clearOrder()">Clear Order</button>
+          <button class="place-order-btn" onclick="placeOrder()">Place Order</button>
+        </div>
+      </div>
+      <div id="order-success" class="order-success"></div>
+    </div>
+  </div>
+
+  <script src="hotel.js"></script>
+</body>
+</html>
